@@ -2,6 +2,10 @@
 
 ## Next release
 
+### 🚀 New
+
+* Add function to read the LN2 pressure.
+
 ### ✨ Improved
 
 * Add times for extra twilight Sun elevation angles in `ephemeris`.

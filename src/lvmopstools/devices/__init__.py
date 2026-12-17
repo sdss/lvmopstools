@@ -7,6 +7,7 @@
 # @License: BSD 3-clause (http://www.opensource.org/licenses/BSD-3-Clause)
 
 from .ion import *
+from .ln2_pressure import *
 from .nps import *
 from .specs import *
 from .switch import *
